@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 216" width="960" height="216">
+  <title>SUPERSAIYAN · One PR a day</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".4"><stop stop-color="#101a32"/><stop offset="1" stop-color="#28396a"/></linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe591"/><stop offset="1" stop-color="#ff7773"/></linearGradient>
+    <clipPath id="frame"><rect width="960" height="216" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0H960V216H0Z"/>
+    <path stroke="#94e8df" stroke-width="3" d="M573 44h8m-4-4v8m109 22h4m197-34h10m-5-5v10m-255-17h3m-112 92h3m395-38h4"/>
+    <circle cx="784" cy="119" r="83" fill="url(#sun)"/>
+    <path fill="#404e85" d="M490 216l144-99 56 33 54-37 61 45 88-76 67 34v100Z"/>
+    <path fill="#23335a" d="M480 216l165-69 44 18 45-18 65 32 116-66 45 16v87Z"/>
+    <path fill="#101a32" d="M452 216l133-32 72 12 75-18 66 15 162-43v66Z"/>
+    <g fill="none" stroke="#86f4d6" stroke-width="5">
+      <path d="M610 197h51l57-58h50l85-85h49"/>
+      <g fill="#14213c"><circle cx="718" cy="139" r="9"/><circle cx="853" cy="54" r="9"/><circle cx="902" cy="54" r="9"/></g>
+    </g>
+    <text x="48" y="111" font-family="Arial, sans-serif" font-weight="bold" font-size="60" fill="#f6f8ff">SUPERSAIYAN</text>
+    <text x="51" y="157" font-family="monospace" font-size="23" fill="#86f4d6">&gt; one PR a day_</text>
+  </g>
+</svg>
